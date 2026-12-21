@@ -1,6 +1,6 @@
 # VERGE
 
-[![CI](https://github.com/evinleox/verge-private/actions/workflows/ci.yml/badge.svg)](https://github.com/evinleox/verge-private/actions/workflows/ci.yml)
+[![CI](https://github.com/evinleox/verge/actions/workflows/ci.yml/badge.svg)](https://github.com/evinleox/verge/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-D11F2D.svg)](LICENSE)
 [![Go](https://img.shields.io/badge/Backend-Go%201.22+-00ADD8.svg)](docs/API_CONTRACT.md)
 [![React](https://img.shields.io/badge/Frontend-React%2019%20%2B%20TypeScript-1D1D1F.svg)](frontend/)
