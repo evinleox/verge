@@ -1,0 +1,63 @@
+services:
+  # Unified Reverse Proxy: supports both Intranet IP (:3000) and Extranet auto-HTTPS (domain)
+  proxy:
+    image: caddy:2-alpine
+    ports:
+      - "${VERGE_HTTP_PORT:-3000}:80"
+      - "${VERGE_HTTPS_PORT:-443}:443"
+    environment:
+      VERGE_SITE: "${VERGE_SITE:-:80}"
+    volumes:
+      - ./deploy/Caddyfile:/etc/caddy/Caddyfile:ro
+      - caddy_data:/data
+      - caddy_config:/config
+    depends_on:
+      - frontend
+      - backend
+    restart: unless-stopped
+
+  frontend:
+    build:
+      context: ./frontend
+      dockerfile: Dockerfile
+      args:
+        VITE_USE_MOCK: "false"
+        VITE_API_BASE_URL: "/api/v1"
+    restart: unless-stopped
+
+  backend:
+    build:
+      context: ./backend
+      dockerfile: Dockerfile
+    environment:
+      PORT: "8080"
+      DB_PATH: "/data/verge.db"
+      GIT_REPO_ROOT: "/data/repos"
+      PUBLIC_URL: "${PUBLIC_URL:-http://localhost:3000}"
+      CORS_ORIGINS: "${PUBLIC_URL:-http://localhost:3000},http://localhost:5173"
+      JWT_SECRET: "${JWT_SECRET:-change-me-in-production-verge-secret}"
+      ADMIN_INITIAL_PASSWORD: "${ADMIN_INITIAL_PASSWORD:-}"
+      SMTP_HOST: "${SMTP_HOST:-mailpit}"
+      SMTP_PORT: "${SMTP_PORT:-1025}"
+      SMTP_USER: "${SMTP_USER:-}"
+      SMTP_PASS: "${SMTP_PASS:-}"
+      SMTP_FROM: "${SMTP_FROM:-no-reply@company.com}"
+      SMTP_TLS: "${SMTP_TLS:-false}"
+      SMTP_TEST_RECIPIENT: "${SMTP_TEST_RECIPIENT:-}"
+    volumes:
+      - verge_data:/data
+    depends_on:
+      - mailpit
+    restart: unless-stopped
+
+  # Optional local SMTP catcher (http://localhost:8025) when SMTP_HOST=mailpit
+  mailpit:
+    image: axllent/mailpit:latest
+    ports:
+      - "8025:8025"
+    restart: unless-stopped
+
+volumes:
+  verge_data:
+  caddy_data:
+  caddy_config:

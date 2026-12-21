@@ -1,0 +1,15 @@
+# VERGE Unified Reverse Proxy (Caddy)
+# - Intranet IP mode:  VERGE_SITE=:80  (no TLS, works on http://<LAN-IP>:3000)
+# - Extranet HTTPS:    VERGE_SITE=review.company.com (automatic Let's Encrypt HTTPS)
+
+{$VERGE_SITE::80} {
+	encode gzip zstd
+
+	handle /api/* {
+		reverse_proxy backend:8080
+	}
+
+	handle {
+		reverse_proxy frontend:80
+	}
+}

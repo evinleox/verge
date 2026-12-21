@@ -1,0 +1,22 @@
+# Root env secrets
+.env
+
+# Dependencies
+node_modules/
+frontend/dist/
+frontend/.env.local
+
+# Go backend
+backend/bin/
+backend/*.db
+backend/*.sqlite
+backend/.env
+*.exe
+*.test
+*.out
+
+# OS & IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
