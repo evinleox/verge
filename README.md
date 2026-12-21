@@ -1,6 +1,6 @@
 # VERGE
 
-[![CI](https://github.com/YOUR_USERNAME/verge/actions/workflows/ci.yml/badge.svg)](https://github.com/YOUR_USERNAME/verge/actions/workflows/ci.yml)
+[![CI](https://github.com/evinleox/verge-private/actions/workflows/ci.yml/badge.svg)](https://github.com/evinleox/verge-private/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-D11F2D.svg)](LICENSE)
 [![Go](https://img.shields.io/badge/Backend-Go%201.22+-00ADD8.svg)](docs/API_CONTRACT.md)
 [![React](https://img.shields.io/badge/Frontend-React%2019%20%2B%20TypeScript-1D1D1F.svg)](frontend/)
@@ -9,7 +9,7 @@
 
 VERGE enforces mandatory Lead Programmer review before any commit reaches protected Git branches. Developers submit changes through a 6-character passcode-gated two-step flow; Lead Programmers inspect side-by-side diffs, post inline code suggestions, edit code directly in the browser to create new patchsets, request changes, or approve and merge into a real Git repository. Every critical event dispatches formal corporate emails directly to `<employee-id>@<company-domain>`.
 
-> _Add a screenshot or 15s GIF of the Apple-style Red & White split-diff workspace here before publishing._
+![VERGE System Architecture](docs/architecture.svg)
 
 ---
 

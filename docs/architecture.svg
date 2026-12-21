@@ -1,0 +1,208 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="1600" height="900" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Inter', 'Segoe UI', sans-serif">
+  <defs>
+    <filter id="cardShadow" x="-8%" y="-8%" width="116%" height="120%">
+      <feDropShadow dx="0" dy="6" stdDeviation="12" flood-color="#000000" flood-opacity="0.045"/>
+      <feDropShadow dx="0" dy="1" stdDeviation="2" flood-color="#000000" flood-opacity="0.03"/>
+    </filter>
+    <marker id="arrowGray" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5" fill="none" stroke="#9A9AA0" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+    </marker>
+    <marker id="arrowRed" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5" fill="none" stroke="#D11F2D" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+    </marker>
+  </defs>
+
+  <!-- Apple Light Canvas -->
+  <rect width="1600" height="900" fill="#F5F5F7"/>
+
+  <!-- Subtle Top Header -->
+  <g transform="translate(72, 54)">
+    <rect x="0" y="0" width="44" height="44" rx="12" fill="#D11F2D"/>
+    <text x="22" y="29" text-anchor="middle" fill="#FFFFFF" font-size="22" font-weight="700" letter-spacing="0.5">V</text>
+    <text x="62" y="21" fill="#1D1D1F" font-size="24" font-weight="700" letter-spacing="1.2">VERGE</text>
+    <text x="62" y="42" fill="#6E6E73" font-size="14" font-weight="500">Pre-Merge Code Review &amp; Approval Gate — System Architecture</text>
+
+    <!-- Tech Pills Right -->
+    <g transform="translate(990, 8)">
+      <rect x="0" y="0" width="96" height="28" rx="14" fill="#FFFFFF" stroke="#E5E5EA"/>
+      <text x="48" y="18.5" text-anchor="middle" fill="#1D1D1F" font-size="12" font-weight="600">Go 1.22+</text>
+      <rect x="108" y="0" width="128" height="28" rx="14" fill="#FFFFFF" stroke="#E5E5EA"/>
+      <text x="172" y="18.5" text-anchor="middle" fill="#1D1D1F" font-size="12" font-weight="600">React 19 + TS</text>
+      <rect x="248" y="0" width="112" height="28" rx="14" fill="#FFFFFF" stroke="#E5E5EA"/>
+      <text x="304" y="18.5" text-anchor="middle" fill="#1D1D1F" font-size="12" font-weight="600">SQLite + Git</text>
+      <rect x="372" y="0" width="94" height="28" rx="14" fill="#FDECEF" stroke="#F6C5CD"/>
+      <text x="419" y="18.5" text-anchor="middle" fill="#D11F2D" font-size="12" font-weight="600">MIT Open</text>
+    </g>
+  </g>
+
+  <!-- Column Headers -->
+  <text x="72" y="144" fill="#86868B" font-size="12" font-weight="600" letter-spacing="1.4">01 · ROLES &amp; BOUNDARIES</text>
+  <text x="456" y="144" fill="#86868B" font-size="12" font-weight="600" letter-spacing="1.4">02 · EDGE PROXY</text>
+  <text x="774" y="144" fill="#86868B" font-size="12" font-weight="600" letter-spacing="1.4">03 · APPLICATION CORE</text>
+  <text x="1196" y="144" fill="#86868B" font-size="12" font-weight="600" letter-spacing="1.4">04 · STORAGE &amp; DELIVERY</text>
+
+  <!-- ==================== COLUMN 1: ROLES ==================== -->
+  <!-- Developer -->
+  <g transform="translate(72, 168)" filter="url(#cardShadow)">
+    <rect width="310" height="176" rx="20" fill="#FFFFFF" stroke="#E8E8ED"/>
+    <rect x="24" y="24" width="84" height="24" rx="12" fill="#F2F2F5"/>
+    <text x="66" y="40" text-anchor="middle" fill="#515154" font-size="11" font-weight="600">DEVELOPER</text>
+    <text x="24" y="76" fill="#1D1D1F" font-size="18" font-weight="600">Code Submission</text>
+    <text x="24" y="102" fill="#6E6E73" font-size="13">Numeric Employee ID login</text>
+    <text x="24" y="124" fill="#6E6E73" font-size="13">2-step confirm + 6-char passcode</text>
+    <text x="24" y="146" fill="#6E6E73" font-size="13">Forced password reset on 1st login</text>
+  </g>
+
+  <!-- Lead Programmer -->
+  <g transform="translate(72, 378)" filter="url(#cardShadow)">
+    <rect width="310" height="196" rx="20" fill="#FFFFFF" stroke="#F3C3CA" stroke-width="1.4"/>
+    <rect x="24" y="24" width="136" height="24" rx="12" fill="#FDECEF"/>
+    <text x="92" y="40" text-anchor="middle" fill="#D11F2D" font-size="11" font-weight="700">LEAD PROGRAMMER</text>
+    <text x="24" y="76" fill="#1D1D1F" font-size="18" font-weight="600">Approval &amp; Merge Gate</text>
+    <text x="24" y="102" fill="#6E6E73" font-size="13">Side-by-side Split Diff &amp; suggestions</text>
+    <text x="24" y="124" fill="#6E6E73" font-size="13">Browser direct edit → Patchset vN+1</text>
+    <text x="24" y="146" fill="#6E6E73" font-size="13">Reject (locks merge) or Approve &amp; Merge</text>
+    <text x="24" y="168" fill="#D11F2D" font-size="12.5" font-weight="600">Manages 6-char alphanumeric passcode</text>
+  </g>
+
+  <!-- System Admin (Isolated) -->
+  <g transform="translate(72, 608)" filter="url(#cardShadow)">
+    <rect width="310" height="186" rx="20" fill="#FFFFFF" stroke="#D11F2D" stroke-width="1.5" stroke-dasharray="6 5"/>
+    <rect x="24" y="24" width="174" height="24" rx="12" fill="#1D1D1F"/>
+    <text x="111" y="40" text-anchor="middle" fill="#FFFFFF" font-size="11" font-weight="600">SYSTEM ADMIN · ISOLATED</text>
+    <text x="24" y="76" fill="#1D1D1F" font-size="18" font-weight="600">Directory &amp; Org Setup</text>
+    <text x="24" y="102" fill="#6E6E73" font-size="13">Employee CRUD + 8-char random pwd</text>
+    <text x="24" y="124" fill="#6E6E73" font-size="13">Configures company email domain</text>
+    <rect x="24" y="142" width="262" height="26" rx="13" fill="#FDECEF"/>
+    <text x="155" y="159" text-anchor="middle" fill="#D11F2D" font-size="11.5" font-weight="600">Zero Code Access — Hard 403 on /changes/*</text>
+  </g>
+
+  <!-- ==================== COLUMN 2: CADDY EDGE PROXY ==================== -->
+  <g transform="translate(456, 168)" filter="url(#cardShadow)">
+    <rect width="244" height="626" rx="22" fill="#FFFFFF" stroke="#E8E8ED"/>
+    <rect x="24" y="28" width="104" height="24" rx="12" fill="#F2F2F5"/>
+    <text x="76" y="44" text-anchor="middle" fill="#515154" font-size="11" font-weight="600">UNIFIED EDGE</text>
+    <text x="24" y="84" fill="#1D1D1F" font-size="20" font-weight="700">Caddy Proxy</text>
+    <text x="24" y="108" fill="#6E6E73" font-size="13">Zero-CORS Same-Origin</text>
+
+    <!-- Mode 1 Card -->
+    <rect x="22" y="144" width="200" height="128" rx="16" fill="#F5F5F7"/>
+    <text x="38" y="172" fill="#1D1D1F" font-size="13" font-weight="600">Intranet IP Mode</text>
+    <text x="38" y="196" fill="#6E6E73" font-size="12" font-family="'SF Mono', monospace">VERGE_SITE=:80</text>
+    <text x="38" y="218" fill="#6E6E73" font-size="12">Instant LAN HTTP access</text>
+    <text x="38" y="238" fill="#6E6E73" font-size="12" font-family="'SF Mono', monospace">http://&lt;LAN-IP&gt;:3000</text>
+
+    <!-- Mode 2 Card -->
+    <rect x="22" y="294" width="200" height="128" rx="16" fill="#FDECEF"/>
+    <text x="38" y="322" fill="#D11F2D" font-size="13" font-weight="600">Extranet HTTPS Mode</text>
+    <text x="38" y="346" fill="#515154" font-size="12" font-family="'SF Mono', monospace">review.company.com</text>
+    <text x="38" y="368" fill="#515154" font-size="12">Auto Let's Encrypt TLS</text>
+    <text x="38" y="388" fill="#515154" font-size="12">Zero manual certbot</text>
+
+    <!-- Routing rules -->
+    <rect x="22" y="454" width="200" height="142" rx="16" fill="#1D1D1F"/>
+    <text x="38" y="484" fill="#FFFFFF" font-size="12" font-weight="600">Routing Rules</text>
+    <text x="38" y="514" fill="#FF8A93" font-size="12" font-family="'SF Mono', monospace">/api/*  → backend:8080</text>
+    <text x="38" y="542" fill="#D1D1D6" font-size="12" font-family="'SF Mono', monospace">/*      → frontend:80</text>
+    <text x="38" y="574" fill="#8E8E93" font-size="11">1-command Docker deploy</text>
+  </g>
+
+  <!-- ==================== COLUMN 3: APPLICATION CORE ==================== -->
+  <!-- Frontend -->
+  <g transform="translate(774, 168)" filter="url(#cardShadow)">
+    <rect width="348" height="234" rx="22" fill="#FFFFFF" stroke="#E8E8ED"/>
+    <rect x="24" y="24" width="128" height="24" rx="12" fill="#F2F2F5"/>
+    <text x="88" y="40" text-anchor="middle" fill="#515154" font-size="11" font-weight="600">SPA · NGINX STATIC</text>
+    <text x="24" y="78" fill="#1D1D1F" font-size="19" font-weight="700">React 19 + TypeScript UI</text>
+    <text x="24" y="106" fill="#6E6E73" font-size="13">Apple-inspired Red &amp; White design system</text>
+    <text x="24" y="130" fill="#6E6E73" font-size="13">LCS Split &amp; Unified Diff + inline suggestions</text>
+    <text x="24" y="154" fill="#6E6E73" font-size="13">EN (default) / 中文 / 日本語 real-time i18n</text>
+    <text x="24" y="178" fill="#6E6E73" font-size="13">One-time password reveal modal in Admin UI</text>
+    <rect x="24" y="194" width="300" height="22" rx="11" fill="#F5F5F7"/>
+    <text x="174" y="209" text-anchor="middle" fill="#515154" font-size="11" font-family="'SF Mono', monospace">Relative API client → /api/v1</text>
+  </g>
+
+  <!-- Go Backend -->
+  <g transform="translate(774, 434)" filter="url(#cardShadow)">
+    <rect width="348" height="360" rx="22" fill="#FFFFFF" stroke="#D11F2D" stroke-width="1.6"/>
+    <rect x="24" y="24" width="146" height="24" rx="12" fill="#D11F2D"/>
+    <text x="97" y="40" text-anchor="middle" fill="#FFFFFF" font-size="11" font-weight="700">GO BACKEND · /API/V1</text>
+    <text x="24" y="78" fill="#1D1D1F" font-size="19" font-weight="700">Security &amp; Workflow Core</text>
+
+    <g transform="translate(24, 100)">
+      <rect x="0" y="0" width="300" height="44" rx="12" fill="#F5F5F7"/>
+      <text x="14" y="19" fill="#1D1D1F" font-size="12.5" font-weight="600">Auth &amp; Strict RBAC Middleware</text>
+      <text x="14" y="35" fill="#6E6E73" font-size="11.5">JWT HS256 · bcrypt · Epoch invalidation · 1st-login lock</text>
+
+      <rect x="0" y="54" width="300" height="44" rx="12" fill="#F5F5F7"/>
+      <text x="14" y="73" fill="#1D1D1F" font-size="12.5" font-weight="600">Token-Bucket Rate Limiter</text>
+      <text x="14" y="89" fill="#6E6E73" font-size="11.5">Per-IP &amp; per-account guards on login &amp; passcode</text>
+
+      <rect x="0" y="108" width="300" height="44" rx="12" fill="#F5F5F7"/>
+      <text x="14" y="127" fill="#1D1D1F" font-size="12.5" font-weight="600">Constant-Time Passcode Gate</text>
+      <text x="14" y="143" fill="#6E6E73" font-size="11.5">6-char alphanumeric verification + 2MB body cap</text>
+
+      <rect x="0" y="162" width="300" height="44" rx="12" fill="#FDECEF"/>
+      <text x="14" y="181" fill="#D11F2D" font-size="12.5" font-weight="600">Crash-Safe Git Ref Recovery</text>
+      <text x="14" y="197" fill="#515154" font-size="11.5">Transactional SQLite + atomic Git ref publish</text>
+
+      <text x="0" y="236" fill="#17804B" font-size="12" font-weight="600">✓ 7/7 Go packages passing `go test -race`</text>
+    </g>
+  </g>
+
+  <!-- ==================== COLUMN 4: STORAGE & DELIVERY ==================== -->
+  <!-- Git Bare Repo -->
+  <g transform="translate(1196, 168)" filter="url(#cardShadow)">
+    <rect width="332" height="190" rx="20" fill="#FFFFFF" stroke="#E8E8ED"/>
+    <rect x="24" y="24" width="114" height="24" rx="12" fill="#FDECEF"/>
+    <text x="81" y="40" text-anchor="middle" fill="#D11F2D" font-size="11" font-weight="700">GIT ENGINE</text>
+    <text x="24" y="76" fill="#1D1D1F" font-size="18" font-weight="600">Bare Git Repository</text>
+    <text x="24" y="104" fill="#6E6E73" font-size="12.5" font-family="'SF Mono', monospace">refs/changes/&lt;id&gt;/v1..vN</text>
+    <text x="24" y="128" fill="#6E6E73" font-size="13">Real Patchset commits per revision</text>
+    <text x="24" y="152" fill="#6E6E73" font-size="13">Protected merge → refs/heads/main</text>
+  </g>
+
+  <!-- SQLite Storage -->
+  <g transform="translate(1196, 388)" filter="url(#cardShadow)">
+    <rect width="332" height="186" rx="20" fill="#FFFFFF" stroke="#E8E8ED"/>
+    <rect x="24" y="24" width="128" height="24" rx="12" fill="#F2F2F5"/>
+    <text x="88" y="40" text-anchor="middle" fill="#515154" font-size="11" font-weight="600">ZERO-CGO SQLITE</text>
+    <text x="24" y="76" fill="#1D1D1F" font-size="18" font-weight="600">Relational State</text>
+    <text x="24" y="104" fill="#6E6E73" font-size="13">Users (bcrypt hashes) &amp; Org Domain</text>
+    <text x="24" y="128" fill="#6E6E73" font-size="13">Changes, Inline Comments &amp; Audit Log</text>
+    <text x="24" y="152" fill="#6E6E73" font-size="13">Repository interface ready for Postgres</text>
+  </g>
+
+  <!-- Async SMTP Mailer -->
+  <g transform="translate(1196, 604)" filter="url(#cardShadow)">
+    <rect width="332" height="190" rx="20" fill="#FFFFFF" stroke="#E8E8ED"/>
+    <rect x="24" y="24" width="130" height="24" rx="12" fill="#E8F5EE"/>
+    <text x="89" y="40" text-anchor="middle" fill="#17804B" font-size="11" font-weight="700">ASYNC SMTP QUEUE</text>
+    <text x="24" y="76" fill="#1D1D1F" font-size="18" font-weight="600">Work Email Delivery</text>
+    <text x="24" y="104" fill="#6E6E73" font-size="12.5" font-family="'SF Mono', monospace">&lt;employee-id&gt;@&lt;company-domain&gt;</text>
+    <text x="24" y="128" fill="#6E6E73" font-size="13">Formal HTML + plain-text notifications</text>
+    <text x="24" y="152" fill="#6E6E73" font-size="13">3-attempt retry · TLS 1.2 · Mailpit dev</text>
+  </g>
+
+  <!-- ==================== CONNECTORS ==================== -->
+  <!-- Col 1 -> Col 2 -->
+  <path d="M 382 256 L 452 256" fill="none" stroke="#9A9AA0" stroke-width="2" marker-end="url(#arrowGray)"/>
+  <path d="M 382 476 L 452 476" fill="none" stroke="#D11F2D" stroke-width="2.2" marker-end="url(#arrowRed)"/>
+  <path d="M 382 700 L 452 700" fill="none" stroke="#D11F2D" stroke-width="1.8" stroke-dasharray="5 4" marker-end="url(#arrowRed)"/>
+
+  <!-- Col 2 -> Col 3 -->
+  <path d="M 700 285 L 770 285" fill="none" stroke="#9A9AA0" stroke-width="2" marker-end="url(#arrowGray)"/>
+  <path d="M 700 595 L 770 595" fill="none" stroke="#D11F2D" stroke-width="2.2" marker-end="url(#arrowRed)"/>
+
+  <!-- Frontend -> Backend (via /api/v1) -->
+  <path d="M 948 402 L 948 430" fill="none" stroke="#9A9AA0" stroke-width="2" marker-end="url(#arrowGray)"/>
+
+  <!-- Col 3 (Backend) -> Col 4 -->
+  <path d="M 1122 520 C 1160 520, 1156 263, 1192 263" fill="none" stroke="#D11F2D" stroke-width="2.2" marker-end="url(#arrowRed)"/>
+  <path d="M 1122 580 C 1156 580, 1158 481, 1192 481" fill="none" stroke="#9A9AA0" stroke-width="2" marker-end="url(#arrowGray)"/>
+  <path d="M 1122 650 C 1158 650, 1158 699, 1192 699" fill="none" stroke="#9A9AA0" stroke-width="2" marker-end="url(#arrowGray)"/>
+
+  <!-- Footer -->
+  <text x="72" y="854" fill="#86868B" font-size="12">VERGE · Open-Source Pre-Merge Code Review Platform</text>
+  <text x="1528" y="854" text-anchor="end" fill="#86868B" font-size="12" font-family="'SF Mono', monospace">github.com/evinleox/verge</text>
+</svg>
